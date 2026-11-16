@@ -4,7 +4,7 @@
 
 Bluesky MCP server for Claude, ChatGPT, Cursor and Codex. Your AI agent can write, publish and schedule Bluesky posts with images or a video through Bluesky's official API (the AT Protocol). There's no scraping, no browser automation and no Bluesky developer app to set up.
 
-It runs on [PostOnce](https://postonce.to)'s hosted MCP server and comes with Bluesky skills, so your agent knows what a good Bluesky post looks like before it posts one.
+It runs on [PostOnce](https://postonce.to?utm_source=github&utm_campaign=bluesky-mcp)'s hosted MCP server and comes with Bluesky skills, so your agent knows what a good Bluesky post looks like before it posts one.
 
 ```
 You:    Write a Bluesky post about our new open-source release, with the
@@ -14,7 +14,7 @@ Claude: Drafted it with the bluesky-post-writer skill: 262 characters, the
         Published on PostOnce to @acme.dev. Here's the live link.
 ```
 
-Full setup guide with examples: [postonce.to/mcp/bluesky](https://postonce.to/mcp/bluesky)
+Full setup guide with examples: [postonce.to/mcp/bluesky](https://postonce.to/mcp/bluesky?utm_source=github&utm_campaign=bluesky-mcp)
 
 ## What you can do
 
@@ -33,7 +33,7 @@ Not supported: threads and replies, quote posts, link preview cards, image alt t
 
 ## Setup (about a minute)
 
-You need a [PostOnce account](https://postonce.to) (free for 7 days, no card) with your Bluesky account connected. Bluesky connects with an app password, not OAuth: create one in the Bluesky app under **Settings → Privacy and security → App passwords**, then enter your handle and that app password in PostOnce's connect form. An app password isn't your main password, and you can revoke it in Bluesky at any time.
+You need a [PostOnce account](https://postonce.to?utm_source=github&utm_campaign=bluesky-mcp) (free for 7 days, no card) with your Bluesky account connected. Bluesky connects with an app password, not OAuth: create one in the Bluesky app under **Settings → Privacy and security → App passwords**, then enter your handle and that app password in PostOnce's connect form. An app password isn't your main password, and you can revoke it in Bluesky at any time.
 
 **Claude (claude.ai and desktop) and ChatGPT:** add a custom connector with the URL below and sign in with PostOnce. No API key.
 
@@ -41,7 +41,7 @@ You need a [PostOnce account](https://postonce.to) (free for 7 days, no card) wi
 https://postonce.to/mcp
 ```
 
-Step-by-step: [Claude](https://postonce.to/integrations/claude) · [ChatGPT](https://postonce.to/integrations/chatgpt)
+Step-by-step: [Claude](https://postonce.to/integrations/claude?utm_source=github&utm_campaign=bluesky-mcp) · [ChatGPT](https://postonce.to/integrations/chatgpt?utm_source=github&utm_campaign=bluesky-mcp)
 
 **Claude Code:** install the plugin. It adds the MCP connection and the skills together, and the first time it connects your browser opens to sign in with PostOnce. No API key.
 
@@ -55,7 +55,7 @@ claude plugin marketplace add postoncehq/plugins
 claude plugin install bluesky-mcp@postoncehq
 ```
 
-Step-by-step: [Claude Code](https://postonce.to/integrations/claude-code) · [Codex](https://postonce.to/integrations/codex) · [Cursor](https://postonce.to/integrations/cursor)
+Step-by-step: [Claude Code](https://postonce.to/integrations/claude-code?utm_source=github&utm_campaign=bluesky-mcp) · [Codex](https://postonce.to/integrations/codex?utm_source=github&utm_campaign=bluesky-mcp) · [Cursor](https://postonce.to/integrations/cursor?utm_source=github&utm_campaign=bluesky-mcp)
 
 **Any other MCP client:** point it at `https://postonce.to/mcp` (Streamable HTTP) and sign in with PostOnce when it asks. Clients without OAuth can send the header `Authorization: Bearer <your PostOnce API key>` instead (API keys are in [PostOnce preferences](https://postonce.to/dashboard/preferences) and need a paid plan).
 
@@ -90,7 +90,7 @@ No. Each post is published on its own; replies and threads aren't supported. For
 Links become clickable, but this server doesn't attach a link preview card. If the visual matters, add an image to the post.
 
 **Is it free?**
-The skills and this repo are free and MIT-licensed. Publishing runs through a PostOnce account, which you can try free for 7 days without entering a card. After that, see [pricing](https://postonce.to/pricing).
+The skills and this repo are free and MIT-licensed. Publishing runs through a PostOnce account, which you can try free for 7 days without entering a card. After that, see [pricing](https://postonce.to/pricing?utm_source=github&utm_campaign=bluesky-mcp).
 
 ## Data and privacy
 
