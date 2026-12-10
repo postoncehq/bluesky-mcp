@@ -44,6 +44,17 @@ Full setup guide with examples: [postonce.to/mcp/bluesky](https://postonce.to/mc
 
 Not supported: threads and replies, quote posts, link preview cards, image alt text, reading your feed or notifications, analytics, DMs, and editing or deleting posts that are already published. Text over 300 characters is cut off, not rejected. This server publishes; it doesn't browse Bluesky for you.
 
+## What the server's tools can do
+
+The hosted PostOnce MCP server (`https://postonce.to/mcp`) has tools that change things on your accounts. Your agent uses them only when you ask:
+
+- **Publish and schedule:** `create_post` and `publish_post` publish a post now or at a scheduled time on the social accounts you choose.
+- **Change or cancel:** `update_post` changes a scheduled post, `cancel_post` cancels it before it goes out, and `update_draft` edits a saved draft.
+- **Automate:** `create_workflow`, `update_workflow` and `delete_workflow` set up, change and delete automatic crossposting rules.
+- **Change access:** `delete_account` disconnects a social account from PostOnce and clears its saved sign-in. Posts already published stay on the platform.
+
+The other tools only read: accounts, posts, drafts, media and analytics. The server can't send direct messages, make payments or delete posts that are already live on a platform.
+
 ## Setup (about a minute)
 
 You need a [PostOnce account](https://postonce.to?utm_source=github&utm_campaign=bluesky-mcp) (free for 7 days, no card) with your Bluesky account connected. Bluesky connects with an app password, not OAuth: create one in the Bluesky app under **Settings → Privacy and security → App passwords**, then enter your handle and that app password in PostOnce's connect form. An app password isn't your main password, and you can revoke it in Bluesky at any time.
