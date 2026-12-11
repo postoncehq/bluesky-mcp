@@ -37,7 +37,7 @@ Links, #hashtags and @mentions are turned into clickable rich text when the post
 
 ## Media
 
-Up to 4 images (JPEG, PNG, WEBP or GIF; large images are resized to fit Bluesky's 2 MB limit), or 1 video (up to 3 minutes and 100 MB). Don't mix images and video. Alt text isn't sent through this server, so put anything essential about the image in the post text, or post from the Bluesky app if alt text matters for that post.
+Up to 4 images (JPEG, PNG, WEBP or GIF; large images are resized to fit Bluesky's 2 MB limit), or 1 video (up to 10 minutes and 300 MB). Don't mix images and video. Alt text isn't sent through this server, so put anything essential about the image in the post text, or post from the Bluesky app if alt text matters for that post.
 
 ## What this server can't do
 

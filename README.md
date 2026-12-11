@@ -35,7 +35,7 @@ Full setup guide with examples: [postonce.to/mcp/bluesky](https://postonce.to/mc
 | --- | --- |
 | Publish a text post now (up to 300 characters) | `create_post` on your connected Bluesky account |
 | Schedule a post for later | `create_post` with `publish_at` |
-| Post up to 4 images, or 1 video (up to 3 minutes, 100 MB) | `create_upload_url`, upload, then `create_post` with `media` |
+| Post up to 4 images, or 1 video (up to 10 minutes, 300 MB) | `create_upload_url`, upload, then `create_post` with `media` |
 | Use links, #hashtags and @mentions | They're turned into clickable rich text when the post is published |
 | Save a draft to finish later | `create_draft` |
 | Check whether a post went out, and get its URL | `get_post` |

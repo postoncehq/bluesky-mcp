@@ -38,7 +38,7 @@ Plan a run of Bluesky posts, write every one, and schedule them once the user ap
 
 ## Write every slot
 
-Draft each post with the `bluesky-post-writer` rules: the point in line 1, one idea, under 300 characters (count each emoji as 2 or more). Text over the limit is cut off at publish. Note media for each slot: up to 4 images or 1 video up to 3 minutes. Alt text isn't sent through this server, so keep essential information in the text.
+Draft each post with the `bluesky-post-writer` rules: the point in line 1, one idea, under 300 characters (count each emoji as 2 or more). Text over the limit is cut off at publish. Note media for each slot: up to 4 images or 1 video up to 10 minutes. Alt text isn't sent through this server, so keep essential information in the text.
 
 This server can't publish threads, replies or quote posts, so don't schedule them. A longer idea becomes standalone posts on different days, or one post plus a note for the user to add replies in the Bluesky app.
 
