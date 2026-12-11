@@ -102,7 +102,7 @@ This server uses Bluesky's official API (the AT Protocol) through PostOnce, and 
 Yes, once it's connected to an MCP server that can publish, like this one. Claude writes the post, then calls `create_post`. It can post now or schedule for later.
 
 **Is it safe for my Bluesky account?**
-Yes. PostOnce connects with a Bluesky app password, not your main password. An app password can't change your password or delete your account, and you can revoke one in Bluesky at any time, which cuts off access immediately. Posts go through Bluesky's official API. Many MCP servers on GitHub drive a logged-in browser session or ask for your main password instead; avoid giving any tool your main password.
+Yes. PostOnce connects with a Bluesky app password, not your main password. An app password can't change your password or delete your account, and you can revoke one in Bluesky at any time, which cuts off access immediately. Posts go through Bluesky's official API. Never give any tool your main Bluesky password.
 
 **Do I need a Bluesky developer account or API key?**
 No. You create an app password in Bluesky's settings and enter it in PostOnce. There's no developer app to register.
